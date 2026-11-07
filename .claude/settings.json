@@ -32,7 +32,8 @@
     "kubernetes-skill@kubernetes-skill": true,
     "rust-analyzer-lsp@claude-plugins-official": true,
     "monzo@tcoretech": true,
-    "home-mcp@home": true
+    "home-mcp@home": true,
+    "clangd-lsp@claude-plugins-official": true
   },
   "extraKnownMarketplaces": {
     "kubernetes-skill": {
