@@ -47,6 +47,10 @@
       "env": {
         "TDARR_URL": "https://tdarr.hq.growse.com"
       }
+    },
+    "retail-orders": {
+      "type": "stdio",
+      "command": "${CLAUDE_PLUGIN_ROOT}/helpers/retail-orders.sh"
     }
   }
 }
